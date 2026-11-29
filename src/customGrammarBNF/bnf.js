@@ -58,7 +58,7 @@ const bnf = `
 
       stringLiteral            ::=  [string-literal] ;
 
-      precedence               ::=  "(" [integer]? ")" ;
+      precedence               ::=  "(" [integer] ")" ;
       
       cut                      ::=  "\`" ;
 

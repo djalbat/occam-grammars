@@ -387,7 +387,7 @@ metaType.                            ::=  [meta-type] ;
 
 
 
-type.                                ::=  [type] |  "<"<NO_WHITESPACE>">" ;
+type.                                ::=  [type] | "<"<NO_WHITESPACE>">" ;
 
 typePrefix.                          ::=  [type] ;
 
