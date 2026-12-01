@@ -2,7 +2,13 @@
 
 const entries = [
   {
-    "special": "^(?:\\||\\(|\\)|\\?|\\*|\\+|::=|;|`|<NO_WHITESPACE>|<END_OF_LINE>)"
+    "special": "^(?:\\||\\(|\\)|\\?|\\*|\\+|::=|;|<NO_WHITESPACE>|<END_OF_LINE>)"
+  },
+  {
+    "escaped-backtick": "^\\\\`"
+  },
+  {
+    "backtick": "^`"
   },
   {
     "integer": "^(?:-?(?:0|[1-9][0-9]*))"
