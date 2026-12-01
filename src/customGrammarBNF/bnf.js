@@ -34,6 +34,8 @@ const bnf = `
  
                                  |  stringLiteral
   
+                                 |  backtick
+  
                                  |  cut
 
                                  |  endOfLine
@@ -60,7 +62,9 @@ const bnf = `
 
       precedence               ::=  "(" [integer] ")" ;
       
-      cut                      ::=  "\`" ;
+      backtick                 ::=  [escaped-backtick] ;
+
+      cut                      ::=  [backtick] ;
 
       endOfLine                ::=  "<END_OF_LINE>" ;
       
