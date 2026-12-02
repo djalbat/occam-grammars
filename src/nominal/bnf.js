@@ -311,7 +311,7 @@ arguments                            ::=  argument ( "," argument )* ;
 
 labels                               ::=  label ( "," label )* ;
 
-types                                ::=  type ( "," type )* ;
+types                                ::=  ( prefixedType | type ) ( "," ( prefixedType | type ) )* ;
 
 
 
@@ -391,7 +391,9 @@ type.                                ::=  [type] | "<"<NO_WHITESPACE>">" ;
 
 typePrefix.                          ::=  [type] ;
 
-typeAlias.                           ::=  type ( ":" typePrefix<NO_WHITESPACE>type )? ;
+prefixedType.                        ::=  [type]<NO_WHITESPACE>[type] ;
+
+typeAlias.                           ::=  type ( ":" prefixedType )? ;
 
 
 
