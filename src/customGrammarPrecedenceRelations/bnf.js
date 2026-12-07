@@ -12,7 +12,7 @@ const bnf = `
                                
                      ;
 
-    relation       ::=  <END_OF_LINE>? [relation] ;
+    relation       ::=  <END_OF_LINE>* [relation] ;
  
     verticalSpace  ::=  <END_OF_LINE>+ ;
 
