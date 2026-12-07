@@ -60,7 +60,7 @@ const bnf = `
 
       stringLiteral            ::=  [string-literal] ;
 
-      precedence               ::=  "(" [integer] ")" ;
+      precedence               ::=  "(" [name] ")" ;
       
       backtick                 ::=  [escaped-backtick] ;
 
