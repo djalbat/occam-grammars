@@ -11,6 +11,7 @@ import JSONView from "./example/view/json";
 import PlainTextView from "./example/view/plainText";
 import CustomGrammarBNFView from "./example/view/customGrammarBNF";
 import CustomGrammarVocabularyView from "./example/view/customGrammarVocabulary";
+import customGrammarPrecedenceRelationsView from "./example/view/customGrammarPrecedenceRelations";
 
 const { renderStyles } = withStyle;
 
@@ -25,6 +26,7 @@ switch (example) {
   case "plain-text" : View = PlainTextView; break;
   case "custom-grammar bnf" : View = CustomGrammarBNFView; break;
   case "custom-grammar vocabulary" : View = CustomGrammarVocabularyView; break;
+  case "custom-grammar precedence-relations" : View = customGrammarPrecedenceRelationsView; break;
 }
 
 renderStyles();
