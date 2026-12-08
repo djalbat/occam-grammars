@@ -2,9 +2,9 @@
 
 const bnf = `
 
-    document       ::=  ( rule | verticalSpace | error )+ ;
+    document       ::=  ( relation | verticalSpace | error )+ ;
 
-    rule           ::=  entry ( operator entry )+ <END_OF_LINE> ;
+    relation       ::=  entry ( operator entry )+ <END_OF_LINE> ;
 
     entry          ::=  [sign]<NO_WHITESPACE>[name] 
     
