@@ -315,15 +315,15 @@ types                                ::=  ( prefixedType | type ) ( "," ( prefix
 
 
 
-argument                             ::=  term ( ) 
+argument                             ::=  term - 
 
-                                       |  type ( )
+                                       |  type -
                                        
                                        ;
 
-metaArgument                         ::=  statement ( ) 
+metaArgument                         ::=  statement - 
 
-                                       |  metaType ( ) 
+                                       |  metaType - 
                                        
                                        ;
 

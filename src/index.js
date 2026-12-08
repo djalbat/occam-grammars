@@ -17,3 +17,5 @@ export { default as PlainTextParser } from "./plainText/parser";
 export { default as CustomGrammarBNFParser } from "./customGrammarBNF/parser";
 export { default as CustomGrammarVocabularyParser } from "./customGrammarVocabulary/parser";
 export { default as CustomGrammarPrecedenceRelationsParser } from "./customGrammarPrecedenceRelations/parser";
+
+export { default as furtlePrecedenceMap } from "./furtle/precedenceMap";
