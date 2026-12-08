@@ -2,7 +2,7 @@
 
 const entries = [
   {
-    "relation": "^(?:<|=|>)"
+    "operator": "^(?:<|=|>)"
   },
   {
     "sign": "^(?:\\+|-)"

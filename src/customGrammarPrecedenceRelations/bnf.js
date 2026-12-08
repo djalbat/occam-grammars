@@ -4,7 +4,7 @@ const bnf = `
 
     document       ::=  ( rule | verticalSpace | error )+ ;
 
-    rule           ::=  entry ( relation entry )+ <END_OF_LINE> ;
+    rule           ::=  entry ( operator entry )+ <END_OF_LINE> ;
 
     entry          ::=  [sign]<NO_WHITESPACE>[name] 
     
@@ -12,7 +12,7 @@ const bnf = `
                                
                      ;
 
-    relation       ::=  <END_OF_LINE>* [relation] ;
+    operator       ::=  <END_OF_LINE>* [operator] ;
  
     verticalSpace  ::=  <END_OF_LINE>+ ;
 
