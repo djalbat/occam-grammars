@@ -4,13 +4,11 @@ const bnf = `
 
     document       ::=  ( relation | verticalSpace | error )+ ;
 
-    relation       ::=  entry ( operator entry )+ <END_OF_LINE> ;
+    relation       ::=  entry ( operator ( entry | reference ) )* <END_OF_LINE> ;
 
-    entry          ::=  [sign]<NO_WHITESPACE>[name] 
+    entry          ::=  [sign]<NO_WHITESPACE>[name] ; 
     
-                     |  [name] 
-                               
-                     ;
+    reference      ::=  [name] ;
 
     operator       ::=  <END_OF_LINE>* [operator] ;
  
