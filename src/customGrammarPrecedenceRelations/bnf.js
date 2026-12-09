@@ -12,7 +12,7 @@ const bnf = `
 
     entry          ::=  [sign]<NO_WHITESPACE>[name] ; 
     
-    reference      ::=  [name] ;
+    reference.     ::=  [name] ;
 
     operator       ::=  <END_OF_LINE>* [operator] ;
  
