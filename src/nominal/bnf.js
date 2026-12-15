@@ -257,7 +257,7 @@ conclusion.                          ::=  ( statement ... <END_OF_LINE> )
                                        
                                        ;
 
-deduction.                           ::=  ( statement ... <END_OF_LINE> )  
+deduction.                           ::=  ( statement ... <END_OF_LINE> )
 
                                        |  ( nonsense ... <END_OF_LINE> )
                                        
